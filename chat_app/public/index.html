@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Basit Sohbet Uygulaması</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+  <!-- Socket.IO CDN -->
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Canlı Sohbet</h1>
+      <div id="nick-area">
+        <input id="nick" placeholder="Takma adını yaz (opsiyonel)" />
+        <button id="setNickBtn">Ayarla</button>
+      </div>
+    </header>
+
+    <main>
+      <ul id="messages"></ul>
+    </main>
+
+    <footer>
+      <input id="msgInput" placeholder="Mesajını yaz..." autocomplete="off" />
+      <button id="sendBtn">Gönder</button>
+    </footer>
+  </div>
+
+  <script src="/client.js"></script>
+</body>
+</html>

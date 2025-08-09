@@ -1,0 +1,17 @@
+/* style.css - çok basit, mobil uyumlu */
+*{box-sizing:border-box}
+body{font-family:Arial, Helvetica, sans-serif;margin:0;background:#f4f7fb;color:#222}
+#app{max-width:800px;margin:0 auto;display:flex;flex-direction:column;height:100vh}
+header{padding:12px 16px;background:#2b7cff;color:white;display:flex;align-items:center;justify-content:space-between}
+header h1{margin:0;font-size:18px}
+#nick-area input{padding:6px;border-radius:4px;border:0}
+#nick-area button{margin-left:8px;padding:6px 10px;border-radius:4px;border:0;background:#0556d6;color:white}
+
+main{flex:1;overflow:auto;padding:12px;background:white}
+#messages{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+#messages li{padding:8px 10px;border-radius:8px;background:#eef4ff;max-width:85%}
+#messages li.me{background:#d1ffd9;align-self:flex-end}
+#messages .meta{font-size:12px;opacity:0.8;margin-bottom:6px}
+footer{display:flex;padding:10px;background:#eee}
+#msgInput{flex:1;padding:10px;border-radius:6px;border:1px solid #ccc}
+#sendBtn{margin-left:8px;padding:10px 14px;border-radius:6px;border:0;background:#2b7cff;color:white}
